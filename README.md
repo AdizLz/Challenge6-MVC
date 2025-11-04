@@ -1,6 +1,6 @@
 Reto6 - Auction Store (Signed Memorabilia)
 
-Overview
+Challenge 6 (Sprint 3)
 --------
 This project is a small online auction store for celebrity-autographed items. It provides a REST API, server-side rendered pages (Mustache), and real-time price updates via WebSocket.
 
@@ -165,5 +165,5 @@ If you want I can:
 
 
 ---
-README generated on 2025-11-03
+
 
